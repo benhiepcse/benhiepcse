@@ -2,17 +2,19 @@
 
 # Hi, I'm Ben 👋
 
-### Aspiring Humanoid Robotics Engineer
+### Aspiring AI Engineer
 
-**Robot Perception · Embodied AI · Vision-Language-Action**
+**Deep Learning · Computer Vision · Vision-Language Models**
 
 Computer Engineering Student at HCMUT, Vietnam
 
-*Building the foundations for robots that perceive, understand, and act.*
+*Building intelligent systems that perceive, understand, and interact with the physical world.*
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=38BDF8&center=true&vCenter=true&width=700&lines=Computer+Vision+for+Robot+Perception;Learning+Vision-Language-Action+Models;Towards+Humanoid+Loco-Manipulation" alt="Computer vision, vision-language-action, and humanoid robotics interests" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=38BDF8&center=true&vCenter=true&width=700&lines=Learning+Deep+Learning+and+Computer+Vision;Exploring+Vision-Language+Models;Building+Towards+Robot+Perception" alt="Deep learning, computer vision, vision-language models, and robot perception" />
 
 <p>
+  <a href="https://benhiepcse.github.io/Portfolio/">Portfolio</a> ·
+  <a href="https://benhiepcse.github.io/Portfolio/resume.pdf">CV</a> ·
   <a href="https://github.com/benhiepcse/Deep-Learning-Image-Classification-Explainability">Current Project</a> ·
   <a href="https://www.linkedin.com/in/levonghiahiep">LinkedIn</a> ·
   <a href="mailto:work.levonghiahiep@gmail.com">Email</a>
@@ -24,9 +26,9 @@ Computer Engineering Student at HCMUT, Vietnam
 
 ## About Me
 
-I'm **Lê Võ Nghĩa Hiệp (Ben)**, a Computer Engineering student at **Ho Chi Minh City University of Technology (HCMUT)**, working towards a career in **Humanoid Robotics and Embodied AI**.
+I'm **Lê Võ Nghĩa Hiệp (Ben)**, a Computer Engineering student at **Ho Chi Minh City University of Technology (HCMUT)**, seeking **AI Engineer internship opportunities**, particularly in **Deep Learning, Computer Vision, and Vision-Language Models**.
 
-My intended specialization is **robot perception and vision-language-action (VLA)**: connecting visual observations and language instructions to robot behavior. I'm currently building my machine learning and deep learning foundations through practical projects, with an emphasis on understanding, reproducibility, and evaluation.
+My engineering foundation comes from team projects in constraint optimization, full-stack development, and embedded systems. My longer-term interests include **robot perception, embodied AI, and vision-language-action models** that connect visual observations and language instructions to robot behavior. I'm currently building my machine learning and deep learning foundations through practical projects, with an emphasis on understanding, reproducibility, and evaluation.
 
 Long term, I want to integrate perception and learned policies with motion planning and control for **language-guided manipulation and humanoid loco-manipulation**.
 
@@ -62,6 +64,37 @@ flowchart TD
 ```
 
 My intended focus is **perception, multimodal grounding, and learned policies**. Planning, control, and simulation are integration interfaces developed with my teammate. This diagram shows possible module relationships; specific projects may use different architectures.
+
+## Education & Awards
+
+**Ho Chi Minh City University of Technology (HCMUT)**  
+B.E. in Computer Engineering · Aug. 2024 – Oct. 2028 (expected)
+
+- **GPA** — 3.4/4.0
+- **Academic Encouragement Scholarship, Type 3** — Semesters 242 and 243
+- **Languages** — Vietnamese (native), English (IELTS 6.0)
+- **Relevant coursework** — Linear Algebra, Probability and Statistics, Data Structures and Algorithms, Computer Architecture, Mathematical Modeling, Operating Systems, and Software Engineering
+- **Upcoming coursework** — Machine Learning
+
+## Engineering Projects
+
+### [Invigilation Allocation Problem](https://github.com/thongvoisme/CO2011-261-CC-2353150)
+
+**Team project · Python · Z3 Solver · PuLP · Streamlit · SAT · ILP**
+
+Developed a constraint-based optimization system for scheduling **73 invigilators across 65 examination sessions**. My contributions included finite automata for schedule validation and constraint verification, with mathematical modeling to address feasibility and workload fairness.
+
+### [Smart E-Mobility Hub](https://github.com/waanney/Software_Engineer_HK261)
+
+**Team project · React · TypeScript · Node.js · Express.js · MongoDB · Vite**
+
+Designed and implemented **Student and Operator Workspaces**, interactive interfaces, and operational dashboards for electric-vehicle reservations, parking, and charging. Contributed to resource allocation, vehicle redistribution, and what-if simulation.
+
+### [Embedded Traffic Light Control System](https://github.com/benhiepcse/CO3009-Traffic-Light)
+
+**Team project · C · STM32F103RB · STM32 HAL · GPIO · I2C · FSM**
+
+Developed a cooperative scheduler with **O(1) update complexity** for periodic and one-shot tasks. Built software timers and modular firmware interfaces, integrating automatic, manual, and timing-adjustment modes with environmental sensing and LCD output.
 
 ## Current Project
 
@@ -104,13 +137,17 @@ For shared robotics projects, my intended focus is **perception, multimodal unde
 
 ## Tools & Technologies
 
-**Current project tools**
+**Tools used while building projects and learning**
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,pytorch,git,github,linux,vscode" alt="Python, PyTorch, Git, GitHub, Linux, and VS Code" />
 </p>
 
-**Developing towards:** C++ · OpenCV · ROS 2 · MuJoCo · robot learning workflows
+**Applied engineering** — Python · C/C++ · TypeScript · React · Node.js · MongoDB · Z3 · PuLP · STM32
+
+**Developing AI toolkit** — PyTorch · Torchvision · OpenCV · Hugging Face · YOLO · Scikit-learn · NumPy · Pandas · Matplotlib
+
+**Long-term learning direction** — ROS 2 · MuJoCo · imitation learning · reinforcement learning · vision-language-action models
 
 ## Engineering Principles
 
