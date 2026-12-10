@@ -15,7 +15,6 @@ Computer Engineering Student at HCMUT, Vietnam
 <p>
   <a href="https://benhiepcse.github.io/Portfolio/">Portfolio</a> ·
   <a href="https://benhiepcse.github.io/Portfolio/resume.pdf">CV</a> ·
-  <a href="https://github.com/benhiepcse/Deep-Learning-Image-Classification-Explainability">Current Project</a> ·
   <a href="https://www.linkedin.com/in/levonghiahiep">LinkedIn</a> ·
   <a href="mailto:work.levonghiahiep@gmail.com">Email</a>
 </p>
@@ -96,32 +95,6 @@ Designed and implemented **Student and Operator Workspaces**, interactive interf
 
 Developed a cooperative scheduler with **O(1) update complexity** for periodic and one-shot tasks. Built software timers and modular firmware interfaces, integrating automatic, manual, and timing-adjustment modes with environmental sensing and LCD output.
 
-## Current Project
-
-### [H01 — Deep Learning Image Classification & Explainability](https://github.com/benhiepcse/Deep-Learning-Image-Classification-Explainability)
-
-**In progress · Individual project**
-
-Building a reproducible image classification workflow while learning how to implement, inspect, and debug deep learning systems.
-
-- **Planned scope:** CIFAR-10 data preparation, a CNN baseline, training and evaluation, and explainability.
-- **Engineering focus:** data integrity, tensor and gradient checks, reproducible experiments, and documented evidence.
-- **Connection to robotics:** developing visual learning and evaluation foundations for later robot perception projects.
-
-Implementation details and available evidence are maintained in the project repository.
-
-## Project Roadmap
-
-| Project | Focus | Status |
-|---|---|---|
-| **H01 · Image Classification & Explainability** | Deep learning foundations and visual model analysis | In progress |
-| **H02 · Real-Time Object Detection & MOT** | Object detection and multi-object tracking | Planned |
-| **H04 · DRL for Vision-Based Robotic Manipulation** | Learning manipulation policies from visual observations | Planned |
-| **C03 · Language-Guided Robotic Manipulation** | Connecting language, perception, and manipulation in a shared project | Planned |
-| **Graduation Project · Voice-Guided Humanoid Intelligence & Whole-Body Loco-Manipulation** | Integrating language-guided tasks with humanoid behavior in MuJoCo | Long-term target |
-
-For shared robotics projects, my intended focus is **perception, multimodal understanding, and learned action policies**, working with a teammate specializing in **control and simulation**. We aim to understand and integrate the complete system together.
-
 ## Learning Path
 
 | Stage | Topics | Purpose |
@@ -159,16 +132,16 @@ For shared robotics projects, my intended focus is **perception, multimodal unde
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=benhiepcse&amp;show_icons=true&amp;hide_rank=true&amp;theme=tokyonight&amp;hide_border=true" alt="Ben's GitHub activity statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=benhiepcse&amp;layout=compact&amp;langs_count=8&amp;theme=tokyonight&amp;hide_border=true" alt="Languages used in Ben's public repositories" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=benhiepcse&amp;theme=tokyonight" alt="Ben's GitHub activity statistics" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=benhiepcse&amp;theme=tokyonight" alt="Public repository counts by primary language" />
 </p>
 
-*Language statistics describe repository code composition, not proficiency.*
+*The language card shows public repository counts by primary language.*
 
 ## GitHub Activity Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=benhiepcse&amp;theme=tokyo-night&amp;hide_border=true" alt="Ben's GitHub contribution activity over time" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=benhiepcse&amp;theme=tokyonight" alt="Ben's GitHub contribution activity over time" />
 </p>
 
 <details>
